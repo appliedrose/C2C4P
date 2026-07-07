@@ -1,0 +1,21 @@
+Port_ID,Description,Mode,VLAN_ID
+1,PC-Bureau-Direction,Access,10
+2,PC-Bureau-Compta,Access,10
+3,PC-Bureau-RH,Access,20
+4,Imprimante-Etage1,Access,20
+5,Camera-IP-Entree,Access,30
+6,Camera-IP-Parking,Access,30
+7,PC-Salle-Reunion,Access,10
+8,Telephone-IP-Accueil,Access,40
+9,Telephone-IP-Direction,Access,40
+10,AP-WiFi-Etage1,Trunk,10 20 30
+11,AP-WiFi-Etage2,Trunk,10 20 40
+12,Serveur-Backup,Access,50
+13,PC-Bureau-IT,Access,50
+14,Switch-Etage2-Uplink,Trunk,10 20 30 40 50
+15,NAS-Stockage,Access,50
+16,PC-Libre,Access,10
+17,PC-Libre-2,Access,20
+18,Non-utilise,Access,999
+19,Routeur-Backup,Trunk,10 50
+20,Uplink-Vers-Coeur,Trunk,10 20 30 40 50

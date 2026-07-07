@@ -2,14 +2,17 @@ import csv
 import re
 from collections import defaultdict
 
+import sys
 
-with open('ports.csv', newline='') as csvfile:
+if len(sys.argv) < 2:
+    print("Usage: python script.py <filename>")
+    sys.exit(1)
+
+filename = sys.argv[1]
+
+with open(filename, newline='') as csvfile:
     portreader = csv.DictReader(csvfile)
     data_list = list(portreader)
-
-for row in data_list:
-    print(row)
-
 
 portmode_access = "switchport mode access"
 portmode_trunk = "switchport mode trunk"

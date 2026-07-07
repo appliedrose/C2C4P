@@ -1,0 +1,49 @@
+Port_ID,Description,Mode,VLAN_ID
+1,Ctrix ZenApp,Access,3
+2,RX (Carte 1),Access,3
+3,Robot Siemens,Access,3
+4,RX (MPAN),Access,3
+5,Data Protector,Access,3
+6,Thecus (LAN 1),Access,3
+7,SAP 1,Access,3
+8,SAP 1,Access,3
+9,SAP 1,Access,3
+10,SAP 1,Access,3
+11,SAP 2,Access,3
+12,SAP 2,Access,3
+13,SAP 2,Access,3
+14,SAP 2,Access,3
+15,UNUSED,Access,67
+16,OP Manager,Access,3
+17,UNUSED,Access,67
+18,UNUSED,Access,67
+19,UNUSED,Access,67
+20,UNUSED,Access,67
+21,MGMT SAP1,Access,99
+22,MGMT SAP2,Access,99
+23,MGMT Nexus UP,Access,99
+24,MGMT Nexus Down,Access,99
+25,Ctrl 1 baie DELL,Access,99
+26,Ctrl 2 baie DELL,Access,99
+27,Ctrl 1 baie HP,Access,99
+28,Ctrl 2 baie HP,Access,99
+29,MGMT Ctrl baie HP,Access,99
+30,iDRAC OP Manager,Access,99
+31,OA Gauche,Access,99
+32,,Access,99
+33,UpLink WG 5600 (M),Access,99
+34,UpLink WG 5600 (S),Access,99
+35,UpLink WG 5600 (M),Access,200
+36,UpLink WG 5600 (S),Access,200
+37,UpLink WG 5600 (M),Access,3
+38,UpLink WG 5600 (S),Access,3
+39,UpLink Virt Connect 1,Access,3
+40,UpLink Virt Connect 2,Access,3
+41,Trunk Virt Connect 1,Trunk,99 200
+42,Trunk Virt Connect 2,Trunk,99 200
+43,UpLink Virt Connect 1,Access,5
+44,UpLink Virt Connect 2,Access,5
+45,UpLink Nexus UP,Access,5
+46,UpLink Nexus Down,Access,5
+47,UpLink Catalyst UP,Access,200
+48,UpLink Nexus ,Access,200
